@@ -4,7 +4,7 @@
 
 ## いま作っているもの
 
-- 駅構内案内アプリ（React Native／Android先行）
+- [駅構内案内アプリ](https://github.com/horikanato0715-prog/station-guide-app)（React Native／Android先行）
   駅で「自分がどこにいるか分からない」人を案内するアプリ。要件定義v1.0が完成し、試作・技術検証の段階です。
 
 ## スキル／学習中
