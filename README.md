@@ -1,16 +1,24 @@
-## Hi there 👋
+# 堀海夏人
 
-<!--
-**horikanato0715-prog/horikanato0715-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+フロントエンドエンジニアを目指して、学習とアプリ制作をしています。
 
-Here are some ideas to get you started:
+## いま作っているもの
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 駅構内案内アプリ（React Native／Android先行）
+  駅で「自分がどこにいるか分からない」人を案内するアプリ。要件定義v1.0が完成し、試作・技術検証の段階です。
+
+## スキル／学習中
+
+- HTML／CSS … freeCodeCamp「Responsive Web Design」認定取得（2026年3月）
+- JavaScript … 学習中
+- React Native … 試作中
+
+## 資格
+
+- ITパスポート
+- 基本情報技術者 … 2026年11月に受験し合格水準。正式な合格発表は2026年12月22日の予定で、発表後にこの表記を更新します。
+
+## 大切にしていること
+
+- 画面の要素には理由があること。分かりやすさと使いやすさを考えて作ること
+- 操作に迷う・進み具合が分からない、といった体験を取り除くこと
